@@ -44,7 +44,7 @@ src/main/java/com/team4ever/backend/
 ### 📄 Swagger 설정
 
 * 위치: `global/config/SwaggerConfig.java`
-* `springdoc-openapi-starter-webmvc-ui:2.5.0` 사용
+* `springdoc-openapi-starter-webmvc-ui:2.2.5` 사용
 * Swagger UI 접속법: `/swagger-ui.html`
 
 ```java
